@@ -8,3 +8,8 @@
 .home-guide .learn-hero h2{font-size:clamp(36px,5vw,61px);line-height:1.08;letter-spacing:-.045em;margin:17px 0 23px}.home-guide .learn-hero h2 em{font-style:normal;color:#00718d}.home-guide>section{scroll-margin-top:165px}#rutines-destreses{scroll-margin-top:165px}.documentation-hero{grid-template-columns:1fr}.home-guide{padding-top:0}.home-guide>.learn-hero{margin-top:24px}.home-guide+.portal-section{margin-top:48px}
 @media(max-width:1100px){.home-guide>section,#rutines-destreses{scroll-margin-top:20px}}
 @media(max-width:620px){.home-guide .learn-hero h2{font-size:36px}}
+
+/* Identitat gràfica i icones de finalitat · 27.11.2026 */
+.top .brand{gap:12px;min-height:74px}.top .brand-logo{display:block;flex:0 0 auto;width:82px;height:70px;object-fit:contain}.category .cat-icon{display:block;width:60px;height:60px;object-fit:contain;padding:6px;margin:0 auto 13px;background:#fff;border:1px solid #d2e3e7;border-radius:16px;box-shadow:0 2px 5px #26323805;transition:transform .16s ease}.category:hover .cat-icon{transform:translateY(-2px)}.category:focus-visible{outline:3px solid #00718d;outline-offset:4px}
+@media(max-width:620px){.top .brand{min-height:60px;gap:10px}.top .brand-logo{width:68px;height:58px}.category .cat-icon{width:56px;height:56px;padding:5px}}
+@media(prefers-reduced-motion:reduce){.category .cat-icon{transition:none}.category:hover .cat-icon{transform:none}}
