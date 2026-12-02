@@ -1,0 +1,17 @@
+CORRECCIÓ DE LES RUTES DEL LOGOTIP I LES ICONES
+
+Les set imatges ja són a l’arrel del repositori. Aquesta actualització adapta el codi a aquesta ubicació; no cal moure ni pujar cap imatge.
+
+1. Descomprimeix el ZIP.
+2. A GitHub, obre crp-badalona/pensament, branca main, a la pantalla on es veu index.html.
+3. Prem Add file > Upload files.
+4. Selecciona els set fitxers de codi solts (sis HTML i app.js) que hi ha dins del ZIP i arrossega’ls a GitHub. No arrosseguis la carpeta exterior. El TXT d’instruccions no cal pujar-lo.
+5. Prem Commit changes.
+6. Espera que Actions acabi en verd.
+7. Obre el web i prem Ctrl+Majúscules+R.
+
+Fitxers de codi: comencem.html, documentacio.html, autories.html, sobre.html, caixa-eines.html, index.html, app.js.
+
+No cal modificar el Sheets ni tornar a pujar les imatges. La icona comparar.svg que ja hi ha a GitHub es conserva.
+
+Canvis preparats però encara no publicats directament per l’assistent.
