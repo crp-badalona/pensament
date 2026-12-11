@@ -1,0 +1,14 @@
+FULLS CRP DE LES CINC RUTINES NOVES
+
+Contingut: 5 plantilles HTML editables i 10 PDF per a l’alumnat. Les plantilles permeten escriure i desar una còpia amb les respostes, o imprimir-la. No transmeten les respostes a cap servidor.
+Autoria: fulls d’aplicació elaborats per al CRP, diferenciats dels originals de Project Zero. Els originals EN/ES es conserven sense modificar.
+
+PUJADA
+Descomprimeix. Al repositori pensament-prova > Add file > Upload files, arrossega les carpetes data i materials del paquet, mantenint-les, i confirma Commit changes. No arrosseguis la carpeta exterior ni el ZIP.
+Els fitxers catalog.json i catalog.demo.json incorporen els enllaços nous i mantenen les 23 fitxes ordenades (rutines, després destreses).
+El CSV és per al catàleg mestre: pots importar-lo a Excel com a UTF-8 separat per comes, o copiar només els tres camps URL de R013, R015, R016, R018 i R019. No substitueix les fórmules d’un Excel existent.
+
+COMPROVACIÓ
+A Caixa d’eines, obre cadascuna de les cinc fitxes: Paraula · Frase · Oració; Deu vegades 2; Pas interior; Principi · Mig · Final; CSI.
+Al final hi han d’aparèixer Plantilla editable, Full per a l’alumnat Infantil i Primària, i Full per a l’alumnat ESO, Batxillerat i FP.
+Els PDF originals de Harvard continuen al seu apartat diferenciat.

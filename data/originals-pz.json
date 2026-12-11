@@ -517,5 +517,174 @@
         "url": "https://pz.harvard.edu/resources/compass-points"
       }
     ]
+  },
+  "R013": {
+    "status": "verified",
+    "title": "Word-Phrase-Sentence",
+    "page": "https://pz.harvard.edu/resources/word-phrase-sentence",
+    "credit": "President and Fellows of Harvard College and Project Zero, Harvard Graduate School of Education.",
+    "license": "CC BY-NC-ND 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+    "checked": "2026-12-09",
+    "attributionStatus": "Autoria de la rutina confirmada",
+    "strategyAttribution": "Project Zero · Word-Phrase-Sentence. Orientacions i exemples del CRP separats dels originals.",
+    "attributionNote": "S’incorpora Word-Phrase-Sentence de Project Zero. No s’incorpora la variant «Idea · Frase · Paraula» del dossier, perquè no se n’ha confirmat l’autoria exacta.",
+    "materialAttribution": "Orientacions, exemples i maquetació preparats per al CRP Ciutat de Badalona. Aquesta atribució es refereix al material del catàleg, no a la creació de l’habilitat o de l’estratègia.",
+    "references": [
+      {
+        "label": "Pàgina oficial de la rutina",
+        "url": "https://pz.harvard.edu/resources/word-phrase-sentence"
+      }
+    ],
+    "downloads": [
+      {
+        "language": "en",
+        "label": "English",
+        "officialUrl": "https://pz.harvard.edu/sites/default/files/2026-05/Word-Phrase-Sentence.pdf",
+        "localPath": "materials/originals-pz/R013_Project_Zero_en.pdf",
+        "sha256": "ff4e2033007bd63a63eac4d768bdd1982fd1916835d9112ab53b593d0541e558",
+        "bytes": 225871
+      },
+      {
+        "language": "es",
+        "label": "Español",
+        "officialUrl": "https://pz.harvard.edu/sites/default/files/2026-01/Spanish%20%288%29_1.pdf",
+        "localPath": "materials/originals-pz/R013_Project_Zero_es.pdf",
+        "sha256": "edde719ab4e9e5de570692dceb6e822e04f4772c2b125b8145cf8bba51316122",
+        "bytes": 149425
+      }
+    ]
+  },
+  "R015": {
+    "status": "verified",
+    "title": "Looking: Ten Times Two",
+    "page": "https://pz.harvard.edu/resources/looking-ten-times-two",
+    "credit": "President and Fellows of Harvard College and Project Zero, Harvard Graduate School of Education.",
+    "license": "CC BY-NC-ND 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+    "checked": "2026-12-09",
+    "attributionStatus": "Autoria de la rutina confirmada",
+    "strategyAttribution": "Project Zero · Looking: Ten Times Two (Artful Thinking). Orientacions i exemples del CRP separats dels originals.",
+    "attributionNote": "Referent verificat: Looking: Ten Times Two, del projecte Artful Thinking de Project Zero. El dossier inclou una variant de memòria individual i ampliació cooperativa; la proposta del web recupera la segona observació de l’original i ho explicita.",
+    "materialAttribution": "Orientacions, exemples i maquetació preparats per al CRP Ciutat de Badalona. Aquesta atribució es refereix al material del catàleg, no a la creació de l’habilitat o de l’estratègia.",
+    "references": [
+      {
+        "label": "Pàgina oficial",
+        "url": "https://pz.harvard.edu/resources/looking-ten-times-two"
+      }
+    ],
+    "downloads": [
+      {
+        "language": "en",
+        "label": "English",
+        "officialUrl": "https://pz.harvard.edu/sites/default/files/2026-05/Looking%20Ten%20Times%20Two%20.pdf",
+        "localPath": "materials/originals-pz/R015_Project_Zero_en.pdf",
+        "sha256": "458e96f9323a6d4007a45634cc187114786858897b4dc68e3ebcebae11721120",
+        "bytes": 509557
+      },
+      {
+        "language": "es",
+        "label": "Español",
+        "officialUrl": "https://pz.harvard.edu/sites/default/files/2026-01/Spanish%20%287%29.pdf",
+        "localPath": "materials/originals-pz/R015_Project_Zero_es.pdf",
+        "sha256": "805ec0cd2df1aa8b83a59e8d30001495b43464745778261a210a525bb055c48d",
+        "bytes": 245550
+      }
+    ]
+  },
+  "R016": {
+    "status": "verified",
+    "title": "Step Inside",
+    "page": "https://pz.harvard.edu/resources/step-inside",
+    "credit": "President and Fellows of Harvard College and Project Zero, Harvard Graduate School of Education.",
+    "license": "CC BY-NC-ND 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+    "checked": "2026-12-09",
+    "attributionStatus": "Autoria de la rutina confirmada",
+    "strategyAttribution": "Project Zero · Step Inside (Artful Thinking), amb la procedència d’Art Works for Schools indicada a la font oficial. Exemples del CRP.",
+    "attributionNote": "Correspon a Step Inside. La pàgina oficial de Project Zero indica que és una adaptació d’Art Works for Schools (2002), amb DeCordova Museum and Sculpture Park, President and Fellows of Harvard College i Underground Railway Theater. Aquesta procedència s’ha de conservar.",
+    "materialAttribution": "Orientacions, exemples i maquetació preparats per al CRP Ciutat de Badalona. Aquesta atribució es refereix al material del catàleg, no a la creació de l’habilitat o de l’estratègia.",
+    "references": [
+      {
+        "label": "Pàgina oficial i procedència",
+        "url": "https://pz.harvard.edu/resources/step-inside"
+      }
+    ],
+    "downloads": [
+      {
+        "language": "en",
+        "label": "English",
+        "officialUrl": "https://pz.harvard.edu/sites/default/files/2026-05/Step%20Inside.pdf",
+        "localPath": "materials/originals-pz/R016_Project_Zero_en.pdf",
+        "sha256": "f9150e753a9bc5c5e1b8dabf56c2f30a3430d747037c51ebf4b2db111789ecd6",
+        "bytes": 209240
+      }
+    ]
+  },
+  "R018": {
+    "status": "verified",
+    "title": "Beginning, Middle, End",
+    "page": "https://pz.harvard.edu/resources/beginning-middle-end",
+    "credit": "President and Fellows of Harvard College and Project Zero, Harvard Graduate School of Education.",
+    "license": "CC BY-NC-ND 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+    "checked": "2026-12-09",
+    "attributionStatus": "Autoria de la rutina confirmada",
+    "strategyAttribution": "Project Zero · Beginning, Middle, End (Artful Thinking). Orientacions i exemples del CRP.",
+    "attributionNote": "Referent verificat: Beginning, Middle, End, del projecte Artful Thinking de Project Zero. La finalitat no és només ordenar tres vinyetes: és obrir relats possibles a partir d’una mateixa imatge.",
+    "materialAttribution": "Orientacions, exemples i maquetació preparats per al CRP Ciutat de Badalona. Aquesta atribució es refereix al material del catàleg, no a la creació de l’habilitat o de l’estratègia.",
+    "references": [
+      {
+        "label": "Pàgina oficial",
+        "url": "https://pz.harvard.edu/resources/beginning-middle-end"
+      }
+    ],
+    "downloads": [
+      {
+        "language": "en",
+        "label": "English",
+        "officialUrl": "https://pz.harvard.edu/sites/default/files/2026-04/Beginning%2C%20Middle%2C%20End%20.pdf",
+        "localPath": "materials/originals-pz/R018_Project_Zero_en.pdf",
+        "sha256": "04ecce796fe0350f8fdfff5276e3183dd559ce1496b49f55600cc2b5ba102f7a",
+        "bytes": 637326
+      },
+      {
+        "language": "es",
+        "label": "Español",
+        "officialUrl": "https://pz.harvard.edu/sites/default/files/2026-01/Inicio%2C%20Mitad%2C%20Final.pdf",
+        "localPath": "materials/originals-pz/R018_Project_Zero_es.pdf",
+        "sha256": "c570e4b797456a4cf28387fd04f044099ee61a32aa6d4bc63a259c855e759444",
+        "bytes": 267061
+      }
+    ]
+  },
+  "R019": {
+    "status": "verified",
+    "title": "Color, Symbol, Image",
+    "page": "https://pz.harvard.edu/resources/color-symbol-image",
+    "credit": "President and Fellows of Harvard College and Project Zero, Harvard Graduate School of Education.",
+    "license": "CC BY-NC-ND 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+    "checked": "2026-12-09",
+    "attributionStatus": "Autoria de la rutina confirmada",
+    "strategyAttribution": "Project Zero · Color, Symbol, Image. Orientacions i exemples del CRP separats dels originals.",
+    "attributionNote": "Referent verificat: Color, Symbol, Image, de Project Zero. La proposta prioritza la síntesi després del contacte amb el contingut i la justificació de les tries; no es valora la destresa artística.",
+    "materialAttribution": "Orientacions, exemples i maquetació preparats per al CRP Ciutat de Badalona. Aquesta atribució es refereix al material del catàleg, no a la creació de l’habilitat o de l’estratègia.",
+    "references": [
+      {
+        "label": "Pàgina oficial",
+        "url": "https://pz.harvard.edu/resources/color-symbol-image"
+      }
+    ],
+    "downloads": [
+      {
+        "language": "en",
+        "label": "English",
+        "officialUrl": "https://pz.harvard.edu/sites/default/files/2026-04/Color%2C%20Symbol%2C%20Image.pdf",
+        "localPath": "materials/originals-pz/R019_Project_Zero_en.pdf",
+        "sha256": "725edc1245b190585b5e5ea66292b1a2732a5647fbbf230b5d3660b4545e2787",
+        "bytes": 131097
+      }
+    ]
   }
 }

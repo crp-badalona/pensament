@@ -1,0 +1,18 @@
+IMATGES A LES PLANTILLES EDITABLES DEL CRP
+
+22 plantilles actualitzades. L’apartat Text, imatge o situació permet escriure, carregar una o diverses imatges, o combinar text i imatges. No hi ha un apartat separat Imatge de treball. També es poden escriure peus i fonts i eliminar imatges.
+Les imatges s'inclouen en imprimir o desar en PDF des del navegador. Si deses una còpia HTML amb les respostes, queden incorporades al fitxer i es poden recuperar en tornar-lo a obrir.
+Formats: PNG, JPG, WebP, GIF i BMP. Màxim 10 MB per imatge. No s'envien a un servidor.
+A CSI també pots carregar el símbol o la imatge que has creat i descriure a quin apartat correspon. A Comparar i contrastar pots afegir les imatges dels dos elements amb els peus A i B.
+
+COM PUJAR-HO
+1. Descomprimeix aquest ZIP.
+2. A la carpeta principal del repositori pensament-prova, Add file > Upload files.
+3. Arrossega la carpeta materials del paquet, sense la carpeta exterior ni el ZIP.
+4. Commit changes. Els enllaços del catàleg mantenen els mateixos noms i no cal modificar data.
+5. Quan acabi Pages, obre una plantilla i prem Ctrl+F5.
+
+PROVA
+Obre Deu vegades 2 > Plantilla editable. Tria una imatge, afegeix-ne la font i escriu les respostes. Prem Imprimeix / Desa en PDF i comprova la imatge. Amb Desa una còpia amb les respostes crea un HTML que podràs reobrir amb les imatges incorporades.
+La imatge pot afegir pàgines a la impressió: no s'ha de forçar tot el contingut a una sola pàgina.
+R001 no tenia plantilla editable en el catàleg existent i no se n'ha creat una en aquest canvi.

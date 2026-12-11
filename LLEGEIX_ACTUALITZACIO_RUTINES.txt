@@ -1,0 +1,24 @@
+ACTUALITZACIÓ DEL CATÀLEG · CRP BADALONA
+
+23 fitxes: les 18 anteriors, 5 incorporacions i una actualització sense duplicar.
+NOVES: R013 Paraula · Frase · Oració; R015 Deu vegades 2; R016 Pas interior; R018 Principi · Mig · Final; R019 CSI.
+ACTUALITZADA: R008 Brúixola · Punts cardinals.
+EXCLOSES: Idea · Frase · Paraula (variant no verificada), Les parts i el tot, Semàfor i Punts de vista · Com em situo? No s'afegeixen fitxes sense autoria confirmada.
+Els identificadors reservats de la proposta no publicada es mantenen: els salts de numeració són intencionats.
+Les fitxes anteriors es conserven; aquest canvi no és una auditoria de retirada de recursos existents.
+
+ABANS DE PUJAR A GITHUB
+1. Descarrega una còpia del repositori pensament-prova (Code > Download ZIP).
+2. Descomprimeix aquest paquet. Conté només fitxers nous o actualitzats.
+3. Copia'ls a la còpia local del web de prova, mantenint les carpetes data i materials; accepta substituir els fitxers homònims.
+4. Puja el contingut a pensament-prova mantenint les mateixes rutes. No pugis el ZIP ni una carpeta contenidora addicional. Si uses la web de GitHub, arrossega també les carpetes per conservar la seva estructura.
+5. Confirma el canvi amb el missatge: Incorpora rutines amb autoria verificada.
+6. Espera que Pages acabi i comprova caixa-eines.html: 23 fitxes, cerca de punts cardinals i les 5 fitxes noves; obre els PDF originals i les interpretacions.
+No s'ha publicat cap canvi des d'aquesta conversa. No s'ha modificat el logo ni l'estil visual.
+
+EXCEL CATÀLEG MESTRE
+Si l'Excel alimenta el web, actualitza'l també abans de tornar-lo a exportar: d'altra manera una exportació antiga esborraria les incorporacions.
+CATALEG_MESTRE_actualitzat.csv conté les 23 files amb les mateixes columnes. Importa'l com a UTF-8 amb separador coma en un full nou i revisa'l abans de substituir les dades del catàleg mestre. No substitueix ni conserva fórmules ni pestanyes d'un Excel que no s'ha facilitat. Si l'Excel té columnes o fórmules addicionals, copia només les 5 noves files i actualitza Nom i Paraules clau de R008.
+
+DRETS
+Els 8 PDF nous són originals EN/ES de Harvard sense modificar. Step Inside conserva la procedència d'Art Works for Schools. Les orientacions catalanes són HTML separats, amb exemples propis; no són traduccions oficials. No s'han creat fulls nous per a l'alumnat ni modificat els existents.

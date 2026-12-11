@@ -1,0 +1,10 @@
+DUES ACCIONS · CAIXA D’EINES I IMPRESSIÓ
+
+1. L’últim botó de les fitxes diu Full per l’alumnat · ESO. El PDF enllaçat es manté.
+2. A les 22 plantilles editables, el peu amb autoria, fonts i referències continua visible a la pantalla. Queda ocult en imprimir o desar en PDF amb el botó d’imprimir del navegador. La plantilla, les respostes i les imatges continuen imprimint-se.
+No es modifica cap PDF descarregable ni cap document original de Project Zero. No es canvien els textos d’autoria.
+
+PUJADA
+Descomprimeix. A la carpeta principal de pensament-prova > Add file > Upload files, arrossega app.js, caixa-eines.html i la carpeta materials. No pugis el ZIP ni la carpeta exterior. Confirma amb Commit changes.
+Quan acabi la publicació, obre Caixa d’eines i prem Ctrl+F5.
+Prova KWL > Plantilla editable > Imprimeix / Desa en PDF: la informació inferior ha de continuar a la pantalla i no ha de sortir a la previsualització d’impressió.
